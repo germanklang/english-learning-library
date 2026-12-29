@@ -70,7 +70,8 @@ const lessons = [
       chinese: "我想點一杯咖啡。"
     }
  ]
-},  
+},
+];
 const lessons = [
   // A1-01
   // A1-02
