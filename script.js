@@ -51,7 +51,7 @@ function lessonMatches(lesson, query, level) {
 function render() {
   const query = searchInput.value.trim();
   const level = levelFilter.value;
-  const filtered = lesson.filter(lesson => lessonMatches(lesson, query, level));
+  const filtered = lessons.filter(lesson => lessonMatches(lesson, query, level));
 
   countLabel.textContent = `${filtered.length} 個單元`;
   emptyState.hidden = filtered.length !== 0;
