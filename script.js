@@ -41,7 +41,7 @@ function actionButtons(text) {
 function lessonMatches(lessons, query, level) {
   const levelMatch = level === "all" || lesson.level === level;
   const haystack = [
-    lesson.title, lesson.topic,
+    lessons.title, lessons.topic,
     ...lesson.vocabulary.flatMap(item => [item.word, item.meaning]),
     ...lesson.sentences.flatMap(item => [item.english, item.chinese])
   ].join(" ").toLocaleLowerCase();
@@ -51,7 +51,7 @@ function lessonMatches(lessons, query, level) {
 function render() {
   const query = searchInput.value.trim();
   const level = levelFilter.value;
-  const filtered = lessons.filter(lesson => lessonMatches(lesson, query, level));
+  const filtered = lessons.filter(lessons => lessonMatches(lesson, query, level));
 
   countLabel.textContent = `${filtered.length} 個單元`;
   emptyState.hidden = filtered.length !== 0;
