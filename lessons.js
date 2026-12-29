@@ -70,5 +70,4 @@ const lessons = [
       chinese: "我想點一杯咖啡。"
     }
   ]
-  }
-];
+  },
