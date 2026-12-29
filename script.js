@@ -41,7 +41,7 @@ function actionButtons(text) {
 function lessonMatches(lessons, query, level) {
   const levelMatch = level === "all" || lesson.level === level;
   const haystack = [
-    lessons.title, lessons.topic,
+    lesson.title, lesson.topic,
     ...lesson.vocabulary.flatMap(item => [item.word, item.meaning]),
     ...lesson.sentences.flatMap(item => [item.english, item.chinese])
   ].join(" ").toLocaleLowerCase();
