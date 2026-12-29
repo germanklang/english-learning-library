@@ -48,7 +48,6 @@ const lessons = [
       { english: "We can meet on Sunday instead.", chinese: "我們可以改在星期日見面。" }
     ]
   },
-
 {
   id: "A1-03",
   level: "A1",
@@ -70,5 +69,5 @@ const lessons = [
       chinese: "我想點一杯咖啡。"
     }
  ]
-},
+ },
   ];
