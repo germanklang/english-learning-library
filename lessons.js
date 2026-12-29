@@ -70,4 +70,53 @@ const lessons = [
     }
  ]
  },
+  
+  {
+    id: "A1-04",
+    level: "A1",
+    title: "Kitchen, Bar & Everyday Expressions",
+    topic: "Food, drinks & daily life · 廚房、調酒與日常生活",
+    vocabulary: [
+      { word: "spoon", meaning: "湯匙" },
+      { word: "barspoon", meaning: "吧匙（調酒用長柄湯匙）" },
+      { word: "mixing spoon", meaning: "攪拌匙" },
+      { word: "shaker", meaning: "雪克杯（搖酒器）" },
+      { word: "shake", meaning: "搖晃；搖盪" },
+      { word: "vibration", meaning: "震動" },
+      { word: "earthquake", meaning: "地震" },
+      { word: "cake", meaning: "蛋糕" },
+      { word: "waffle", meaning: "格子鬆餅" },
+      { word: "frying pan", meaning: "平底鍋" },
+      { word: "pen", meaning: "筆" },
+      { word: "outfit", meaning: "穿搭；全套服裝" },
+      { word: "stunning", meaning: "絕美的；令人驚豔的；超吸睛的" }
+    ],
+    sentences: [
+      {
+        english: "Nothing is missing.",
+        chinese: "沒有遺漏任何東西；什麼都不缺。"
+      },
+      {
+        english: "Everything is just right.",
+        chinese: "一切都剛剛好。"
+      },
+      {
+        english: "This is a shaker.",
+        chinese: "這是一個雪克杯。"
+      },
+      {
+        english: "Please take your time.",
+        chinese: "請慢慢來；不用急。"
+      },
+      {
+        english: "Your outfit is absolutely stunning!",
+        chinese: "你的穿搭真是絕美！"
+      },
+      {
+        english: "Enjoy!",
+        chinese: "請慢用！；祝你玩得開心！"
+      }
+    ]
+  },
+  
   ];
