@@ -71,7 +71,7 @@ const lessons = [
     }
  ]
 },
-];
+
 const lessons = [
   // A1-01
   // A1-02
