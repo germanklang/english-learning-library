@@ -117,5 +117,5 @@ const lessons = [
         chinese: "請慢用！；祝你玩得開心！"
       }
     ]
-  },
+  }
   ];
