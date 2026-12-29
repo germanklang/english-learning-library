@@ -69,5 +69,3 @@ const lessons = [
       english: "I'd like to order a coffee.",
       chinese: "我想點一杯咖啡。"
     }
-  ]
- },
