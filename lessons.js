@@ -47,10 +47,10 @@ const lessons = [
       { english: "Are you available this Saturday?", chinese: "你這個星期六有空嗎？" },
       { english: "We can meet on Sunday instead.", chinese: "我們可以改在星期日見面。" }
     ]
-  }
-];
+  },
+
 {
-  id: "A1-00",
+  id: "A1-1229",
   level: "A1",
   title: "At the Restaurant",
   topic: "Food · 餐廳與飲食",
@@ -69,3 +69,6 @@ const lessons = [
       english: "I'd like to order a coffee.",
       chinese: "我想點一杯咖啡。"
     }
+ ]
+  },  
+  ];
