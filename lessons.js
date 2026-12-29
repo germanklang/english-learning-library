@@ -50,7 +50,7 @@ const lessons = [
   }
 ];
 {
-  id: "A1-03",
+  id: "A1-00",
   level: "A1",
   title: "At the Restaurant",
   topic: "Food · 餐廳與飲食",
@@ -70,4 +70,5 @@ const lessons = [
       chinese: "我想點一杯咖啡。"
     }
   ]
-  },
+  }
+];
