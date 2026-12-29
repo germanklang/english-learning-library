@@ -49,3 +49,26 @@ const lessons = [
     ]
   }
 ];
+{
+  id: "A1-01",
+  level: "A1",
+  title: "At the Restaurant",
+  topic: "Food · 餐廳與飲食",
+  vocabulary: [
+    { word: "menu", meaning: "菜單" },
+    { word: "order", meaning: "點餐；訂購" },
+    { word: "waiter", meaning: "服務生" },
+    { word: "bill", meaning: "帳單" }
+  ],
+  sentences: [
+    {
+      english: "Can I see the menu, please?",
+      chinese: "請問可以給我看菜單嗎？"
+    },
+    {
+      english: "I'd like to order a coffee.",
+      chinese: "我想點一杯咖啡。"
+    }
+  ]
+},
+];
