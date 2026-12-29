@@ -1,4 +1,4 @@
-// 在這裡新增或修改課程。每個單元包含程度、標題、單字與例句。
+
 const lessons = [
   {
     id: "A1-01",
@@ -48,29 +48,22 @@ const lessons = [
       { english: "We can meet on Sunday instead.", chinese: "我們可以改在星期日見面。" }
     ]
   },
-{
-  id: "A1-03",
-  level: "A1",
-  title: "At the Restaurant",
-  topic: "Food · 餐廳與飲食",
-  vocabulary: [
-    { word: "menu", meaning: "菜單" },
-    { word: "order", meaning: "點餐；訂購" },
-    { word: "waiter", meaning: "服務生" },
-    { word: "bill", meaning: "帳單" }
-  ],
-  sentences: [
-    {
-      english: "Can I see the menu, please?",
-      chinese: "請問可以給我看菜單嗎？"
-    },
-    {
-      english: "I'd like to order a coffee.",
-      chinese: "我想點一杯咖啡。"
-    }
- ]
- },
-  
+  {
+    id: "A1-03",
+    level: "A1",
+    title: "At the Restaurant",
+    topic: "Food · 餐廳與飲食",
+    vocabulary: [
+      { word: "menu", meaning: "菜單" },
+      { word: "order", meaning: "點餐；訂購" },
+      { word: "waiter", meaning: "服務生" },
+      { word: "bill", meaning: "帳單" }
+    ],
+    sentences: [
+      { english: "Can I see the menu, please?", chinese: "請問可以給我看菜單嗎？" },
+      { english: "I'd like to order a coffee.", chinese: "我想點一杯咖啡。" }
+    ]
+  },
   {
     id: "A1-04",
     level: "A1",
@@ -92,30 +85,12 @@ const lessons = [
       { word: "stunning", meaning: "絕美的；令人驚豔的；超吸睛的" }
     ],
     sentences: [
-      {
-        english: "Nothing is missing.",
-        chinese: "沒有遺漏任何東西；什麼都不缺。"
-      },
-      {
-        english: "Everything is just right.",
-        chinese: "一切都剛剛好。"
-      },
-      {
-        english: "This is a shaker.",
-        chinese: "這是一個雪克杯。"
-      },
-      {
-        english: "Please take your time.",
-        chinese: "請慢慢來；不用急。"
-      },
-      {
-        english: "Your outfit is absolutely stunning!",
-        chinese: "你的穿搭真是絕美！"
-      },
-      {
-        english: "Enjoy!",
-        chinese: "請慢用！；祝你玩得開心！"
-      }
+      { english: "Nothing is missing.", chinese: "沒有遺漏任何東西；什麼都不缺。" },
+      { english: "Everything is just right.", chinese: "一切都剛剛好。" },
+      { english: "This is a shaker.", chinese: "這是一個雪克杯。" },
+      { english: "Please take your time.", chinese: "請慢慢來；不用急。" },
+      { english: "Your outfit is absolutely stunning!", chinese: "你的穿搭真是絕美！" },
+      { english: "Enjoy!", chinese: "請慢用！；祝你玩得開心！" }
     ]
   }
-  ];
+];
