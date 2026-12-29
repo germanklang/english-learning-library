@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="英文課後複習教材：單字、例句與發音練習。">
+  <title>English Learning Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="English Learning Library 首頁">
+      <span class="brand-mark">E</span>
+      <span><strong>English Learning Library</strong><small>英文課後複習室</small></span>
+    </a>
+    <span class="header-note">LEARN · LISTEN · REVIEW</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="welcome">
+      <p class="eyebrow">YOUR ENGLISH STUDY SPACE</p>
+      <h1>把今天學過的英文，<br class="mobile-break">再聽一次。</h1>
+      <p class="welcome-copy">單字、例句與發音整理在一起。每天花幾分鐘，慢慢累積英文語感。</p>
+    </section>
+
+    <section class="toolbar" aria-label="教材篩選">
+      <label class="search-wrap">
+        <span class="sr-only">搜尋教材</span>
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="搜尋單字、句子或中文…" autocomplete="off">
+      </label>
+      <label class="select-wrap">
+        <span class="sr-only">選擇程度</span>
+        <select id="levelFilter">
+          <option value="all">所有程度</option>
+          <option value="A1">A1</option>
+          <option value="A2">A2</option>
+          <option value="B1">B1</option>
+        </select>
+      </label>
+    </section>
+
+    <div class="section-heading">
+      <div><p class="eyebrow">LESSON COLLECTION</p><h2>課程單元</h2></div>
+      <span id="lessonCount" class="count-label"></span>
+    </div>
+
+    <section id="lessonGrid" class="lesson-grid" aria-live="polite"></section>
+    <p id="emptyState" class="empty-state" hidden>找不到符合條件的教材，試試其他關鍵字。</p>
+
+    <section class="how-to">
+      <div class="how-icon">♫</div>
+      <div>
+        <h3>怎麼練習發音？</h3>
+        <p>按「播放」可直接聽取裝置提供的英文語音；按「Google」可開啟 Google 翻譯，使用 Google 的發音播放。不同裝置的語音可能略有差異。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>English Learning Library</span>
+    <span>Made for learning, one sentence at a time.</span>
+  </footer>
+
+  <script src="lessons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
