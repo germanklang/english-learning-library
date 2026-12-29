@@ -38,7 +38,7 @@ function actionButtons(text) {
   </div>`;
 }
 
-function lessonMatches(lesson, query, level) {
+function lessonMatches(lessons, query, level) {
   const levelMatch = level === "all" || lesson.level === level;
   const haystack = [
     lesson.title, lesson.topic,
