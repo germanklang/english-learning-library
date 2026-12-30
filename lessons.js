@@ -1,4 +1,3 @@
-
 const lessons = [
   {
     id: "A1-01",
@@ -112,22 +111,11 @@ const lessons = [
     ],
    
     sentences: [
-      {
-        english: "Mud is not the same as a muddler.",
-        chinese: "Mud 是泥巴，不是 muddler（調酒搗棒）。"
-      },
-      {
-        english: "You can peel an apple.",
-        chinese: "你可以削蘋果皮。"
-      },
-      {
-        english: "Cut the pear on the cutting board.",
-        chinese: "在砧板上切梨子。"
-      },
-      {
-        english: "A dagger is a short weapon, not a kitchen knife.",
-        chinese: "Dagger 是匕首，不是一般廚房刀具。"
-      }
+      { english: "Mud is not the same as a muddler.", chinese: "Mud 是泥巴，不是 muddler（調酒搗棒）。" },
+      { english: "You can peel an apple.", chinese: "你可以削蘋果皮。" },
+      { english: "Cut the pear on the cutting board.", chinese: "在砧板上切梨子。" },
+      { english: "A dagger is a short weapon, not a kitchen knife.", chinese: "Dagger 是匕首，不是一般廚房刀具。"
+       } 
     ]
-},
+}
 ];
