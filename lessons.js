@@ -110,9 +110,24 @@ const lessons = [
       { word: "pear", meaning: "梨子" },
       { word: "apple", meaning: "蘋果" }
     ],
-    sentences: [ {word: "mud", meaning:"泥巴。不要和muddler（調酒搗棒）混淆。"},
- { word: "peel", meaning: "可以當動詞削皮，也可以當名詞「果皮」"},
-{ word: "cut",meaning: "既是動詞，也可以當名詞。例如:a cut（一道切口）。"},
-{ word: "dagger",meaning:"匕首，不是一般廚房刀具 knife。“}]
-  }
+   
+    sentences: [
+      {
+        english: "Mud is not the same as a muddler.",
+        chinese: "Mud 是泥巴，不是 muddler（調酒搗棒）。"
+      },
+      {
+        english: "You can peel an apple.",
+        chinese: "你可以削蘋果皮。"
+      },
+      {
+        english: "Cut the pear on the cutting board.",
+        chinese: "在砧板上切梨子。"
+      },
+      {
+        english: "A dagger is a short weapon, not a kitchen knife.",
+        chinese: "Dagger 是匕首，不是一般廚房刀具。"
+      }
+    ]
+
 ];
