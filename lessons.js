@@ -93,4 +93,25 @@ const lessons = [
       { english: "Enjoy!", chinese: "請慢用！；祝你玩得開心！" }
     ]
   }
+  
+  {
+    id: "A1-05",
+    level: "A1",
+    title: "Cocktails, Kitchen & Fruits",
+    topic: "Food, drinks & kitchen tools · 調酒、廚房與水果",
+    vocabulary: [
+      { word: "cocktail", meaning: "雞尾酒；調酒" },
+      { word: "mud", meaning: "泥巴；泥濘" },
+      { word: "muddler", meaning: "搗棒（調酒用）" },
+      { word: "jigger", meaning: "量酒器；盎司量杯" },
+      { word: "cut", meaning: "切；切割" },
+      { word: "cutting board", meaning: "砧板" },
+      { word: "peel", meaning: "削皮；果皮" },
+      { word: "dagger", meaning: "匕首；短劍" },
+      { word: "pear", meaning: "梨子" },
+      { word: "apple", meaning: "蘋果" }
+    ],
+    sentences: []
+  },
+
 ];
