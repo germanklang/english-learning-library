@@ -116,5 +116,109 @@ const lessons = [
       { english: "A dagger is a short weapon, not a kitchen knife.", chinese: "Dagger 是匕首，不是一般廚房刀具。"
        } 
     ]
-}
+},
+  
+  {
+    id: "A1-06",
+    level: "A1",
+    title: "Everyday Situations: Actions, Sounds & Conversations",
+    topic: "日常情境 · 動作、聲音與對話",
+
+    vocabulary: [
+      { word: "get", meaning: "拿取；取得" },
+      { word: "parcel", meaning: "包裹" },
+      { word: "hear", meaning: "聽見；聽到" },
+      { word: "listen", meaning: "聆聽；專心聽" },
+      { word: "loud", meaning: "大聲的；吵鬧的" },
+      { word: "knock", meaning: "敲；敲門" },
+      { word: "inside", meaning: "在裡面" },
+      { word: "answer", meaning: "回答；應門" },
+      { word: "cry", meaning: "哭泣" },
+      { word: "music", meaning: "音樂" }
+    ],
+
+    sentences: [
+      {
+        english: "Can you get me the parcel?",
+        chinese: "你可以幫我拿包裹嗎？"
+      },
+      {
+        english: "Can you get me a glass of water?",
+        chinese: "你可以幫我拿一杯水嗎？"
+      },
+      {
+        english: "Where are you? I hear some music.",
+        chinese: "你在哪裡？我聽到一些音樂。"
+      },
+      {
+        english: "I'm at Ximending.",
+        chinese: "我在西門町。"
+      },
+      {
+        english: "It's loud here. I can't hear you.",
+        chinese: "這裡很吵，我聽不到你說話。"
+      },
+      {
+        english: "I hear the music. Do you hear the music, too?",
+        chinese: "我聽到音樂了。你也聽得到嗎？"
+      },
+      {
+        english: "No, I hear nothing.",
+        chinese: "不，我什麼也沒聽到。"
+      },
+      {
+        english: "I listen to music every day.",
+        chinese: "我每天聽音樂。"
+      },
+      {
+        english: "Listen to this song!",
+        chinese: "聽聽這首歌！"
+      },
+      {
+        english: "Is someone in there?",
+        chinese: "裡面有人嗎？"
+      },
+      {
+        english: "Shall we knock on the door?",
+        chinese: "我們要敲門嗎？"
+      },
+      {
+        english: "Yes, I think someone's inside.",
+        chinese: "好啊，我覺得裡面有人。"
+      },
+      {
+        english: "What if nobody answers?",
+        chinese: "如果沒有人應門呢？"
+      },
+      {
+        english: "Let's try again.",
+        chinese: "我們再試一次吧！"
+      },
+      {
+        english: "Shall we go inside?",
+        chinese: "我們要進去嗎？"
+      },
+      {
+        english: "Shall we call him?",
+        chinese: "我們要打電話給他嗎？"
+      },
+      {
+        english: "Shall we wait here?",
+        chinese: "我們要在這裡等嗎？"
+      },
+      {
+        english: "I hear someone crying.",
+        chinese: "我聽到有人正在哭。"
+      },
+      
+      {
+        english: "How are you doing?",
+        chinese: "你最近好嗎？"
+      },
+      {
+        english: "I'm doing great, thanks.",
+        chinese: "我很好，謝謝！"
+      }
+    ]
+  },
 ];
