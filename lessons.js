@@ -129,5 +129,5 @@ const lessons = [
         chinese: "Dagger 是匕首，不是一般廚房刀具。"
       }
     ]
-
+},
 ];
