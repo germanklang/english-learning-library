@@ -109,7 +109,6 @@ const lessons = [
       { word: "pear", meaning: "梨子" },
       { word: "apple", meaning: "蘋果" }
     ],
-   
     sentences: [
       { english: "Mud is not the same as a muddler.", chinese: "Mud 是泥巴，不是 muddler（調酒搗棒）。" },
       { english: "You can peel an apple.", chinese: "你可以削蘋果皮。" },
