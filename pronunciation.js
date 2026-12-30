@@ -51,6 +51,7 @@ const pronunciationCategories = [
 
             vocabulary: [
               { word: "pee", ipa: "/piː/", meaning: "尿尿（口語）" },
+              { word: "meet", ipa: "/miːt/", meaning: "見面" },
               { word: "beet", ipa: "/biːt/", meaning: "甜菜根" }
             ]
           }
