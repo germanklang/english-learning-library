@@ -22,7 +22,15 @@
       <h1>把今天學過的英文，<br class="mobile-break">再聽一次。</h1>
       <p class="welcome-copy">單字、例句與發音整理在一起。每天花幾分鐘，慢慢累積英文語感。</p>
     </section>
-
+    <nav class="library-tabs" aria-label="教材類型">
+      <button id="topicTab" class="library-tab active" type="button">
+        Topic Lessons
+      </button>
+      <button id="pronunciationTab" class="library-tab" type="button">
+        Pronunciation Lab
+      </button>
+    </nav>
+        <section id="topicPanel">
     <section class="toolbar" aria-label="教材篩選">
       <label class="search-wrap">
         <span class="sr-only">搜尋教材</span>
@@ -49,6 +57,17 @@
     <p id="emptyState" class="empty-state" hidden>找不到符合條件的教材，試試其他關鍵字。</p>
 
     <section class="how-to">
+          </section>
+              <section id="pronunciationPanel" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SOUND COLLECTION</p>
+          <h2>Pronunciation Lab</h2>
+        </div>
+      </div>
+
+      <div id="pronunciationGrid" class="lesson-grid"></div>
+    </section>
       <div class="how-icon">♫</div>
       <div>
         <h3>怎麼練習發音？</h3>
