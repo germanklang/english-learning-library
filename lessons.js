@@ -92,8 +92,7 @@ const lessons = [
       { english: "Your outfit is absolutely stunning!", chinese: "你的穿搭真是絕美！" },
       { english: "Enjoy!", chinese: "請慢用！；祝你玩得開心！" }
     ]
-  }
-  
+  },
   {
     id: "A1-05",
     level: "A1",
@@ -115,5 +114,5 @@ const lessons = [
  { word: "peel", meaning: "可以當動詞削皮，也可以當名詞「果皮」"},
 { word: "cut",meaning: "既是動詞，也可以當名詞。例如:a cut（一道切口）。"},
 { word: "dagger",meaning:"匕首，不是一般廚房刀具 knife。“}]
-  },
+  }
 ];
