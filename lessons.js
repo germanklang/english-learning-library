@@ -210,7 +210,14 @@ const lessons = [
         english: "I hear someone crying.",
         chinese: "我聽到有人正在哭。"
       },
-      
+       {
+      english: "This cocktail is for you, from the gentleman at table 3.",
+      chinese: "這是三桌那位先生給您的雞尾酒。"
+      },
+      {
+        english: "Great job!",
+        chinese: "做得好！"
+      },
       {
         english: "How are you doing?",
         chinese: "你最近好嗎？"
