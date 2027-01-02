@@ -107,6 +107,7 @@ const lessons = [
       { word: "peel", meaning: "削皮；果皮" },
       { word: "dagger", meaning: "匕首；短劍" },
       { word: "pear", meaning: "梨子" },
+      { word: "absolutely", meaning: "十分；當然" },
       { word: "apple", meaning: "蘋果" }
     ],
     sentences: [
