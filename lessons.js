@@ -76,6 +76,7 @@ const lessons = [
       { word: "shake", meaning: "搖晃；搖盪" },
       { word: "vibration", meaning: "震動" },
       { word: "earthquake", meaning: "地震" },
+      { word: "absolutely", meaning: "十分；當然" },
       { word: "cake", meaning: "蛋糕" },
       { word: "waffle", meaning: "格子鬆餅" },
       { word: "frying pan", meaning: "平底鍋" },
@@ -107,7 +108,6 @@ const lessons = [
       { word: "peel", meaning: "削皮；果皮" },
       { word: "dagger", meaning: "匕首；短劍" },
       { word: "pear", meaning: "梨子" },
-      { word: "absolutely", meaning: "十分；當然" },
       { word: "apple", meaning: "蘋果" }
     ],
     sentences: [
